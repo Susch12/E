@@ -1,0 +1,19 @@
+{
+  "name": "efirma-sandbox-simulator",
+  "version": "1.0.0",
+  "description": "Sandboxed simulation environment for analyzing the E-Firma Smart Backup malicious extension - SECURITY EDUCATION ONLY",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "simulate": "node src/index.js",
+    "simulate:verbose": "node src/index.js --verbose",
+    "simulate:json": "node src/index.js --output json",
+    "simulate:redteam": "node src/index.js --output redteam",
+    "simulate:live": "node src/index.js --live",
+    "server": "node src/mock-server/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0"
+  }
+}
